@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feed — CodeAlpha Social</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-page" data-page="feed">
+
+  <header id="navbar" class="navbar"></header>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-column">
+      <div class="create-post-box">
+        <img id="create-box-avatar" class="avatar" alt="Your avatar">
+        <button type="button" class="open-create" onclick="window.location.href='create-post.html'">
+          What's happening? Share a photo…
+        </button>
+        <div class="quick-icons">
+          <button type="button" class="quick-icon" title="Create post" onclick="window.location.href='create-post.html'">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="feed-tabs" role="tablist">
+        <button class="feed-tab active" id="tab-my-feed" type="button">My Feed</button>
+        <button class="feed-tab" id="tab-discover" type="button">Discover</button>
+      </div>
+
+      <div id="feed-container"></div>
+      <div class="load-more-wrap">
+        <button id="load-more-btn" class="btn btn-light hidden" type="button">Load more</button>
+      </div>
+    </main>
+
+    <aside class="right-rail">
+      <div class="rail-card" id="me-card"></div>
+      <div class="rail-card">
+        <h3>Suggested for you <a href="search.html">See all</a></h3>
+        <div id="suggestions-list"></div>
+      </div>
+      <div class="rail-card muted" style="font-size:12.5px">
+        CodeAlpha_SocialMediaPlatform — Task 2, Full Stack Development Internship.
+        Built with Django REST Framework + vanilla JS.
+      </div>
+    </aside>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav"></nav>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/likes.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/follows.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>

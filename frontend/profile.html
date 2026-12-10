@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile — CodeAlpha Social</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-page" data-page="profile">
+
+  <header id="navbar" class="navbar"></header>
+
+  <div class="app-layout single">
+    <main class="main-column">
+      <a href="feed.html" class="back-link">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Back to feed
+      </a>
+
+      <div id="profile-container">
+        <div class="profile-card">
+          <div class="profile-cover"></div>
+          <div class="profile-head">
+            <img id="profile-avatar" class="avatar avatar-xl" alt="Profile picture">
+            <div class="p-info">
+              <h2 id="profile-fullname">Loading…</h2>
+              <div class="p-username" id="profile-username">@…</div>
+            </div>
+            <div class="p-actions" id="profile-actions"></div>
+          </div>
+          <div class="profile-stats">
+            <button class="stat-btn" type="button">
+              <span class="num" id="stat-posts">–</span><span class="lbl">Posts</span>
+            </button>
+            <button class="stat-btn" type="button" id="stat-followers-btn">
+              <span class="num" id="stat-followers">–</span><span class="lbl">Followers</span>
+            </button>
+            <button class="stat-btn" type="button" id="stat-following-btn">
+              <span class="num" id="stat-following">–</span><span class="lbl">Following</span>
+            </button>
+          </div>
+          <div class="profile-meta">
+            <div class="bio" id="profile-bio"></div>
+            <div class="meta-line hidden" id="meta-location">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span></span>
+            </div>
+            <div class="meta-line hidden" id="meta-website">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              <a target="_blank" rel="noopener"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="profile-section-title">Posts</h3>
+      <div class="posts-grid" id="profile-posts-grid"></div>
+      <div class="load-more-wrap">
+        <button id="load-more-btn" class="btn btn-light hidden" type="button">Load more</button>
+      </div>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav"></nav>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/likes.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/follows.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

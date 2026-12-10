@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account — CodeAlpha Social</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="auth-body">
+
+  <main class="auth-shell">
+    <aside class="auth-side">
+      <a class="auth-brand" href="index.html">
+        <span class="brand-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2 5 13h5l-1.5 9L19 9.5h-5.5L13 2z" fill="currentColor"/></svg>
+        </span>
+        CodeAlpha<span style="opacity:.85">Social</span>
+      </a>
+      <div class="auth-tagline">
+        <h2>Join the community.<br>Start sharing today.</h2>
+        <p>One account gives you a profile, a photo feed, followers, likes, comments and notifications.</p>
+        <div class="auth-stats">
+          <div class="stat"><div class="num">Free</div><div class="lbl">Forever</div></div>
+          <div class="stat"><div class="num">30s</div><div class="lbl">To sign up</div></div>
+          <div class="stat"><div class="num">100%</div><div class="lbl">Functional demo</div></div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="auth-panel">
+      <h1>Create your account</h1>
+      <p class="auth-sub">Usernames and emails must be unique.</p>
+
+      <div id="register-alert" class="hidden"></div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="reg-username">Username *</label>
+          <input class="form-control" type="text" id="reg-username" name="username"
+                 placeholder="letters, numbers, _ (min 3)" autocomplete="username" required>
+          <div class="field-error hidden" id="err-username"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-email">Email *</label>
+          <input class="form-control" type="email" id="reg-email" name="email"
+                 placeholder="you@example.com" autocomplete="email" required>
+          <div class="field-error hidden" id="err-email"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-first-name">First name</label>
+          <input class="form-control" type="text" id="reg-first-name" name="first_name"
+                 placeholder="Your first name" autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-last-name">Last name</label>
+          <input class="form-control" type="text" id="reg-last-name" name="last_name"
+                 placeholder="Your last name" autocomplete="family-name">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-password">Password *</label>
+          <div class="input-wrap">
+            <input class="form-control" type="password" id="reg-password" name="password"
+                   placeholder="8+ characters" autocomplete="new-password" required>
+            <button type="button" class="input-action" id="toggle-password" aria-label="Show password">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <div class="form-hint">At least 8 characters — not too common, not all numbers.</div>
+          <div class="field-error hidden" id="err-password"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-password2">Confirm password *</label>
+          <input class="form-control" type="password" id="reg-password2" name="password2"
+                 placeholder="Repeat your password" autocomplete="new-password" required>
+          <div class="field-error hidden" id="err-password2"></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="register-submit">Create account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+
+  <div id="toast-root"></div>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

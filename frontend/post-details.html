@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post — CodeAlpha Social</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-page" data-page="post">
+
+  <header id="navbar" class="navbar"></header>
+
+  <div class="app-layout single">
+    <main class="post-detail-wrap">
+      <a href="feed.html" class="back-link">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Back to feed
+      </a>
+
+      <div id="post-detail-container"></div>
+
+      <div class="comments-card">
+        <h3 id="comments-title">Comments</h3>
+        <div id="comments-list"></div>
+        <form class="add-comment-bar" id="add-comment-form">
+          <img id="comment-avatar" class="avatar avatar-sm" alt="Your avatar">
+          <input type="text" id="comment-input" maxlength="1000"
+                 placeholder="Add a comment…" autocomplete="off">
+          <button type="submit" class="btn btn-primary btn-sm" id="comment-submit" disabled>Post</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav"></nav>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/likes.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/follows.js"></script>
+</body>
+</html>

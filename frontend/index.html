@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attractive Social — Share your world</title>
+  <meta name="description" content="Attractive Social is a modern social media platform: posts, likes, comments, follows and notifications. Built with Django REST Framework + vanilla JS.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="landing-page">
+
+  <header class="landing-nav">
+    <div class="navbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2 5 13h5l-1.5 9L19 9.5h-5.5L13 2z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-name">Attractive<span class="grad-text">Social</span></span>
+      </a>
+      <nav class="nav-links" id="landing-links">
+        <a class="lnk" href="#features">Features</a>
+        <a class="lnk" href="#tech">Tech Stack</a>
+        <a class="lnk" href="login.html">Log in</a>
+        <a class="btn btn-primary btn-sm" href="register.html">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="hero-badge"><span class="dot-live"></span> Full Stack Development Internship · Task 2</span>
+    <h1>Share your world.<br><span class="grad-text">Connect with everyone.</span></h1>
+    <p class="hero-sub">
+      Attractive Social is a modern social platform where you can publish photo posts,
+      follow creators, like and comment in real time, and get notified when your
+      community engages with you.
+    </p>
+    <div class="hero-ctas" id="hero-ctas">
+      <a class="btn btn-primary btn-lg" href="register.html">Create your account</a>
+      <a class="btn btn-light btn-lg" href="feed.html">Explore the feed</a>
+    </div>
+    <p class="hero-note">Demo login: <b>alice_johnson</b> · password <b>Alpha@2026</b></p>
+
+    <div class="hero-preview" aria-hidden="true">
+      <div class="mock-card">
+        <div class="mock-head"><span class="m-av"></span><span class="m-line"></span></div>
+        <div class="mock-media g1"></div>
+        <div class="mock-foot"><span class="m-line short"></span><span class="m-line"></span></div>
+      </div>
+      <div class="mock-card">
+        <div class="mock-head"><span class="m-av"></span><span class="m-line"></span></div>
+        <div class="mock-media g2"></div>
+        <div class="mock-foot"><span class="m-line short"></span><span class="m-line"></span></div>
+      </div>
+      <div class="mock-card">
+        <div class="mock-head"><span class="m-av"></span><span class="m-line"></span></div>
+        <div class="mock-media g3"></div>
+        <div class="mock-foot"><span class="m-line short"></span><span class="m-line"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section" id="features">
+    <div class="section-head">
+      <h2>Everything a social platform needs</h2>
+      <p>From authentication to notifications — a complete, real product experience.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Profiles & Follows</h3>
+        <p>Create your profile with a picture and bio, follow creators you love, and build a personalized feed.</p>
+      </div>
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <h3>Photo Posts</h3>
+        <p>Publish posts with images and captions. Edit or delete your own posts anytime.</p>
+      </div>
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3>Likes & Comments</h3>
+        <p>Double-tap to like, join the conversation with comments — all updating instantly without a page reload.</p>
+      </div>
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+        <h3>Smart Notifications</h3>
+        <p>Know the moment someone likes your post, comments, or starts following you.</p>
+      </div>
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Search & Discover</h3>
+        <p>Find people by name or username and explore posts by caption keywords.</p>
+      </div>
+      <div class="feature-card">
+        <div class="f-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Secure by Design</h3>
+        <p>JWT authentication, hashed passwords, owner-only editing and validated uploads.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tech-band" id="tech">
+    <div class="section-head">
+      <h2>Built with a modern stack</h2>
+      <p>A clean separation between a Django REST API and a fast vanilla-JS frontend.</p>
+    </div>
+    <div class="tech-chips">
+      <span class="tech-chip"><b>Django</b> 5</span>
+      <span class="tech-chip"><b>Django REST</b> Framework</span>
+      <span class="tech-chip"><b>Simple JWT</b> auth</span>
+      <span class="tech-chip"><b>SQLite</b> → PostgreSQL ready</span>
+      <span class="tech-chip"><b>HTML5</b> / CSS3</span>
+      <span class="tech-chip"><b>Vanilla JS</b> + Fetch API</span>
+      <span class="tech-chip"><b>Pillow</b> image handling</span>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-box">
+      <h2>Ready to join the community?</h2>
+      <p>Register in seconds and start posting, following and sharing today.</p>
+      <a class="btn btn-white btn-lg" href="register.html">Get started — it's free</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="#features">Features</a>
+      <a href="login.html">Log in</a>
+      <a href="register.html">Register</a>
+      <a href="/admin/">Admin</a>
+    </div>
+    <div>Attractive_SocialMediaPlatform · Full Stack Development Internship — Task 2</div>
+  </footer>
+
+  <div id="toast-root"></div>
+  <script src="js/main.js"></script>
+  <script>
+    // Landing page personalization: if the visitor is already logged in,
+    // make the primary CTA go straight to the feed.
+    (function () {
+      if (window.CAAuth && window.CAAuth.isLoggedIn()) {
+        var ctas = document.getElementById('hero-ctas');
+        if (ctas) {
+          ctas.innerHTML =
+            '<a class="btn btn-primary btn-lg" href="feed.html">Open your feed</a>' +
+            '<a class="btn btn-light btn-lg" href="notifications.html">Notifications</a>';
+        }
+        var links = document.getElementById('landing-links');
+        if (links) {
+          links.innerHTML =
+            '<a class="lnk" href="#features">Features</a>' +
+            '<a class="lnk" href="feed.html">Feed</a>' +
+            '<a class="btn btn-primary btn-sm" href="profile.html">My profile</a>';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

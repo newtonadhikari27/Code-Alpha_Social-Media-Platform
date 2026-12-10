@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create post — CodeAlpha Social</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5dfc'/%3E%3Cstop offset='1' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 12 20 36h10l-4 16 18-26H34z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-page" data-page="create">
+
+  <header id="navbar" class="navbar"></header>
+
+  <div class="app-layout single">
+    <main class="main-column" style="max-width:560px">
+      <a href="feed.html" class="back-link">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Back to feed
+      </a>
+
+      <h1 class="page-title">Create a new post</h1>
+
+      <div class="rail-card" style="padding:24px">
+        <div id="create-alert" class="hidden"></div>
+
+        <form id="create-post-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="post-image-input">Photo *</label>
+            <div class="dropzone" id="dropzone">
+              <div class="dz-ic">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+              </div>
+              <strong>Click to select an image</strong><br>
+              or drag &amp; drop it here<br>
+              <span style="font-size:12.5px">JPG, PNG, WebP or GIF · max 5 MB</span>
+              <input type="file" id="post-image-input" accept="image/jpeg,image/png,image/webp,image/gif" class="hidden">
+            </div>
+            <div class="image-preview-wrap hidden" id="image-preview-wrap">
+              <img id="image-preview" alt="Selected image preview">
+              <button type="button" class="remove-image-btn" id="remove-image-btn" aria-label="Remove image">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              </button>
+            </div>
+            <div class="field-error hidden" id="err-image"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="post-caption">Caption</label>
+            <textarea class="form-control" id="post-caption" rows="4" maxlength="2200"
+                      placeholder="Write a caption… #hashtags work too"></textarea>
+            <div class="char-counter" id="caption-counter">0 / 2200</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="create-post-submit" disabled>
+            Publish post
+          </button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav"></nav>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>
