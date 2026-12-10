@@ -1,7 +1,7 @@
 # CodeAlpha_SocialMediaPlatform
 
 A complete, modern, fully functional social media platform built for the
-**CodeAlpha Full Stack Development Internship — Task 2**.
+**CodeAlpha Full Stack Development **.
 
 Users can register, create profiles, publish photo posts, like, comment,
 follow each other, search, and receive notifications — all through a
