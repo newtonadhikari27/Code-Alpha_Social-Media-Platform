@@ -319,7 +319,5 @@ python manage.py seed_data
 
 ## 📄 Notes
 
-- Demo profile/post images are generated programmatically at seed time —
-  no external downloads required.
-- This project was created for the CodeAlpha Full Stack Development
-  Internship (Task 2) and is free to use for learning purposes.
+- Demo profile/post images are generated programmatically at seed time — no external downloads required.
+- This project was created for the CodeAlpha Full Stack Development and is free to use for learning purposes.
